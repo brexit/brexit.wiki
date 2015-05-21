@@ -10,6 +10,11 @@ Explore:
 * ...and read what EU critics have to say
 * Watch video clips and debates
 
-Contribute and help to our understanding
-* You can create a new issue
-* etc.
+How to contribute:
+* Sign up at Github.com (you can use a dummy email address as Github does not need to confirm it)
+* Open an "Issue" and put your content there: https://github.com/brexit/brexit/issues
+* If you want to be added as a collaborator with the ability to edit and create pages, open an "Issue" requesting this.
+
+License:
+* All original work submitted here is in the public domain: https://creativecommons.org/publicdomain/zero/1.0/
+* Other work submitted here which already has copyright assigned will retain its copyright and is included here for fair use and educational purposes only.
