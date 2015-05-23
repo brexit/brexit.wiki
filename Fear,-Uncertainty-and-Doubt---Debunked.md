@@ -20,3 +20,9 @@ The CBI are a business lobby group who are funded by the EU, 800k over the last 
 * In 2003 he also said "The risks of staying outside the Euro far outweigh any risks of joining".
 * Meanwhile the former boss of the CBI, Lord Digby Jones says: "Leaving EU could be massive boost for British jobs... We are faced with an unelected ruling elite in Brussels that still can't balance its books, where the culture is still one of marching valiantly towards 1970 and where criticism is condescendingly seen as heretical." http://www.express.co.uk/news/uk/441693/Leaving-EU-could-be-massive-boost-for-British-jobs-says-former-CBI-boss-Lord-Digby-Jones
 
+
+EU Army
+farage
+Clegg - 'Dangerous fantasy'
+Juncker -
+
