@@ -1,6 +1,10 @@
 ### Helmut Kohl - Former German Chancellor
 * "We want European Union, a United States of Europe."
 
+??? Delors vision is a uniform Europe with no member states, just one single state
+
+??? Heath quote not about united europe, than years later, yes it is.
+
 ### Angela Merkel
 * "I believe we will come to it step by step. The process of handing over authorities to a unified European department will take 20-30 years."
 
