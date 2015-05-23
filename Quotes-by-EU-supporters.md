@@ -12,6 +12,11 @@
 * "There is a single legal personality for the EU, the primacy of European law."
 * "If it's a 'Yes,' we will say "On we go!" and if it's a 'No' we will say "We continue!"
 
+EU Army - Juncker asserts the EU army will: “react more credibly to the threat to peace in a member state or in a neighbouring state.”
+“You would not create a European army to use it immediately. But a common army among the Europeans would convey that we are serious about defending the values of the European Union.” he said
+
+???James Brokenshire, a home office minister has already stated in parliament that if the circumstances were right, they would invoke Article 222 and allow foreign troops into the UK to control British people.
+
 ### Viviane Reding - Vice President of the European Commission (2010-2014)
 
 * "Strengthening Europe's legitimacy can be best done by turning our Union into a United States of Europe. As in the U.S., we need a two-chamber system for the United States of Europe. A strong political Union with a strong government (the Commission) and two Chambers - the European Parliament and a 'Senate' of Member States."
