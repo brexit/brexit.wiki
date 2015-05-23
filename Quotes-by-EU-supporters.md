@@ -4,6 +4,27 @@
 ??? Delors vision is a uniform Europe with no member states, just one single state
 
 ??? Heath quote not about united europe, than years later, yes it is.
+“There are some who fear that, in going into Europe, we in some way will sacrifice independence and democracy…..These fears I need hardly add are completely unjustified”
+
+Claud Cheysson, former French Foreign Minister and member of the European Commission:
+“The Europe of Maastricht could only have been created in the absence of democracy”
+
+
+Klaus Kinkel, German Foreign Minister
+“Politicians should have the courage to take decisions….against the will of the people”
+
+Jean Monnet chief architect and one of the founding fathers of European Unity: (EEC/Common Market/EU. Next Title?) on 3 April 1952:
+“The fusion (of economic functions) would compel nations to fuse their sovereignty into that of a single European State.”
+3 April 1952
+‘Europe’s nations should be guided towards the super-state without their people understanding what is happening. This can be accomplished by successive steps each disguised as having an economic purpose, but which will eventually and irreversibly lead to federation.’
+
+Raymonde Barre, French Prime Minister and Commissioner
+“I have never understood why public opinion about European ideas should be taken into account”
+
+"Hans Joerg Schelling (the Austrian Federal Finance Minister) on Mr Cameron and a referendum:
+'I think politicians must decide and act,” he said. “And if politicians believe they have to ask the people, that indicates that they are not prepared to take the necessary consequences and decisions.' "
+
+
 
 ### Angela Merkel
 * "I believe we will come to it step by step. The process of handing over authorities to a unified European department will take 20-30 years."
